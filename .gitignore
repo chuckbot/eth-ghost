@@ -1,0 +1,15 @@
+# Binarios
+ghost
+bin/
+dist/
+
+# Dependencias
+vendor/
+
+# Variables de entorno (¡Seguridad!)
+.env
+*.local
+
+# IDEs
+.vscode/
+.idea/
